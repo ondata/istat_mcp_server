@@ -16,7 +16,7 @@ dependencies = [
     "tenacity>=9.2.1",
     "pydantic>=2.14.4",
     "python-dotenv>=1.2.4",
-    "duckdb>=2.0.0",
+    "duckdb>=2.0.1",
 ]
 
 [project.optional-dependencies]
